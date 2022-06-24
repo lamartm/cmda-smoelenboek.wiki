@@ -1,4 +1,4 @@
-Ik had alle feedback van vorige week toegepast en kwam uiteindelijk op dit uit:
+Ik had alle feedback van vorige week toegepast en kwam uiteindelijk op dit uit.
 
 ![eind versie homepage](https://user-images.githubusercontent.com/55801193/175447592-b717f143-e816-40f2-b19e-7a2f5a44806f.png)
 
@@ -11,6 +11,7 @@ Je ziet hier ook dat een rode bolletje naast de filters staan. Deze geven aan we
 Op de detail pagina had ik de data gesplitst:
 
 ![eind versie detail](https://user-images.githubusercontent.com/55801193/175447915-4da71341-f586-48a4-885a-bdf5bbcb981c.png)
+
 
 Onze opdrachtgever was erg tevreden met ons werk in onze eindpresentatie. Ze vonden het idee erg leuk en wouden het snel al gebruiken. We kregen nog wel kleine feedback puntjes, zoals dat de legenda niet hoeft uit te leggen dat rood gelijk staat aan dat een filter aan staat. In plaats daarvan wouden ze dat we hier uitleggen dat wit gelijk staat aan aanwezig en rood aan afwezig. Verder was het ook nog dat de labels niet altijd opgepakt worden. Dit hadden we dan nog snel toegevoegd:
 
