@@ -18,4 +18,4 @@ Onze opdrachtgever was erg tevreden met ons werk in onze eindpresentatie. Ze von
 ![eind versie laatste feedback](https://user-images.githubusercontent.com/55801193/175448181-54fa8c39-a3fc-4684-8caf-ad3f1e2cc45a.png)
 
 
-We waren zelf erg tevreden met het project, en vonden het al met al een leuk process.
+We waren zelf erg tevreden met het project, en vonden het al met al een leuk process. We hopen dat we dit uiteindelijk in de hallen van CMD zien staan
