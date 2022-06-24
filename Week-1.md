@@ -70,3 +70,9 @@ Ik verwachte zelf iets erg ingewikkeld, maar nadat ik de documentatie ging lezen
 Persoonlijk was mijn doel voor week 1 om een werkende prototype te maken die met prismic werkt. Ik dacht niet super veel om de styling, en ging vooral kijken of het allemaal werkt.
 
 Dit is mijn eerste prototype:
+![image](https://user-images.githubusercontent.com/55801193/175436784-84a71840-3183-468a-aa6c-91c732365993.png)
+
+En dit is de detail page hiervan:
+![v1 detail](https://user-images.githubusercontent.com/55801193/175436819-3c4db95e-2f50-4121-915d-16d68a872722.png)
+
+Je kan hieruit zien dat ik mij vooral ging focussen om alle user stories erin toe te voegen. Een docent kan je boven aan de homepage zoeken door zijn naam in te typen. Als je een connectie met een docent wilt maken, door meer informatie over hun te lezen, kan je dit doen op de detail page. Als laatst, doordat Prismic nu werkt, kan een docent zijn/haar profiel wijzigen.
