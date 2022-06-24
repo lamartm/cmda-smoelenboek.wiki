@@ -1,0 +1,10 @@
+In week 2 kreeg ik eerst te horen dat het design wat anders uit kon zien. Werd ons gezegd of wij konden kijken of het design niet meer aan de CMD huisstijl konden laten lijken. Ook of we een mogelijkheid toe konden voegen waarin een docent zijn aanwezigheid kan geven. Denk dan dat je met een druk van een knop kan aangeven of je op een bepaalde dag er wel of niet ben.
+
+Ik begon toen te werken aan een design. Als oplossing op het probleem dat je niet je beschikbaarheid snel kan veranderen, dacht ik aan een knop op de homepage die je brengt naar een pagina die je dit laat doen. Op deze pagina zoek je eerst op de naam van de docent, en dan kan je je aanwezigheid aanpassen.
+
+In de CMD huisstijl zag ik dat behalve geel en zwart, er andere kleuren ook gebruikt werden. Namelijk twee kleuren combinaties; roze en donkerblauw, licht groen en donker rood. Ik vond dat ik deze twee kleurcombinaties goed kon gebruiken voor de aanwezigheid pagina; een voor wanneer je beschikbaar bent, en de ander voor wanneer je onbeschikbaar bent. Dit is het design die ik toen had gemaakt:
+![image](https://user-images.githubusercontent.com/55801193/175438127-04ef91c9-fd95-4255-80e8-6705d135b21f.png)
+
+Tijdens mijn design review kreeg ik te horen dat het wel een leuk idee was dat ik de verschillende kleur combinaties ging gebruiken, maar dat er hierdoor niet een geheel kwam, qua design. Ook werkte de kleuren ook niet goed met het aangeven of een docent beschikbaar was of niet. Het roze zou een gebruiker een negatieve gevoel geven, dus dat ze niet beschikbaar zijn en omgekeerd voor het licht groene.
+
+Ik wou dit meenemen wanneer ik dit zou uitwerken, maar na een meeting met de opdrachtgever werd het mij duidelijk gemaakt dat bijna geen docent zijn beschikbaarheid hier zou aanpassen. Weinig zouden helemaal naar het scherm lopen om daar op het knop te klikken. Dit is waarom ik besloot om deze feature nier verder uit te werken. Ook kreeg ik feedback van de opdrachtgever dat ik aan een manier moest nadenken waardoor de gebruiker op een touchscreen kan typen. Je hebt geen fysieke toetsenbord naast het scherm, dus we moesten hiervoor een oplossing bedenken.
